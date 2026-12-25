@@ -7,7 +7,7 @@
 - **Stack:** Node.js (v24) + Express backend (`server/`), React 18 + Vite + Tailwind CSS + Recharts + Lucide icons frontend (`src/`).
 - **Architecture:** Single-service Express server serving REST APIs (`/api/*`) and built React SPA (`dist/`). Currently persists scenarios to local JSON (`data/scenarios.json`); **migration to Neon PostgreSQL is pending**.
 - **Constraints:** Zero-cost deployment only (no credit card), stateless backend required, public GitHub repo, accessible for 7 days post-submission.
-- **Current Status:** Official ABES Cloud rate card applied & verified. **Live Neon PostgreSQL connection, automatic table creation, CRUD, and persistence across server restarts are ALL VERIFIED.** `npm run build` passes. Remaining: initialize Git & push to GitHub, deploy to Render (Free Tier).
+- **Current Status:** Official ABES Cloud rate card applied & verified. Live Neon PostgreSQL persistence verified. Git initialized and pushed to `https://github.com/Yashrai001/CloudWise.git` (commit `7100272`). `/health` and `/api/health` verified returning real commit hash. Ready for Render deployment.
 
 ---
 
